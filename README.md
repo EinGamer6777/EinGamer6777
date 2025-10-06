@@ -1,5 +1,9 @@
 ## Hi there 👋
+I'm a programmer.
 
+
+
+THE END
 <!--
 **EinGamer6777/EinGamer6777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
